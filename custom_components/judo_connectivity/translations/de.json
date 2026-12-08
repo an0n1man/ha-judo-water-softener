@@ -7,7 +7,8 @@
         "data": {
           "host": "IP-Adresse des Connectivity-Moduls",
           "username": "Benutzername",
-          "password": "Passwort"
+          "password": "Passwort",
+          "module_software": "Software-Version des Connectivity-Moduls"
         }
       },
       "reconfigure": {
@@ -39,6 +40,20 @@
       "unique_id_mismatch": "Anderes Gerät erkannt",
       "reconfigure_successful": "Neu konfiguriert",
       "reauth_successful": "Erneut angemeldet"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Software des Connectivity-Moduls",
+        "description": "Die Version aus dem Webinterface des Connectivity-Moduls auswählen, nicht die Firmware der Gerätesteuerung. Die Unterstützung für 3.04 ist experimentell. Bei Gerätetyp 0x33 entfernt die Auswahl von 3.04 betroffene Entitäten und ihre Anpassungen.",
+        "data": {"module_software": "Software-Version des Connectivity-Moduls"}
+      }
+    }
+  },
+  "selector": {
+    "module_software": {
+      "options": {"unknown": "Andere oder unbekannt", "v3_04": "3.04", "v3_20_plus": "3.20 oder neuer"}
     }
   }
 }

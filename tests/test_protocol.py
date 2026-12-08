@@ -35,6 +35,26 @@ class ProtocolTests(unittest.TestCase):
         with self.assertRaises(j.ApiError): j.decode('salt',b'\0',0x33)
         with self.assertRaises(ValueError): j.commands(0x33)['set_hardness'].path('abcdef')
         with self.assertRaises(ValueError): j.commands(0x33)['set_holiday'].path()
+    def test_http_error_explanations(self):
+        class Handler(BaseHTTPRequestHandler):
+            status=400
+            def do_GET(self):
+                self.send_response(self.status); self.end_headers()
+            def log_message(self,*args): pass
+        server=ThreadingHTTPServer(('127.0.0.1',0),Handler); thread=Thread(target=server.serve_forever,daemon=True); thread.start()
+        standalone_path=Path(__file__).parents[1]/'debugging/judo_api_debug.py'
+        standalone_spec=importlib.util.spec_from_file_location('judo_debug_test',standalone_path)
+        standalone=importlib.util.module_from_spec(standalone_spec); sys.modules[standalone_spec.name]=standalone; standalone_spec.loader.exec_module(standalone)
+        original=j.http.client.HTTPConnection
+        try:
+            with patch.object(j.http.client,'HTTPConnection',side_effect=lambda host,timeout:original(host,server.server_port,timeout=timeout)),patch.object(j.time,'sleep'):
+                for module in (j,standalone):
+                    for status,message in ((400,'command not allowed'),(429,'not processed within 1.5 seconds')):
+                        with self.subTest(module=module.__name__,status=status):
+                            Handler.status=status
+                            client=module.Client('127.0.0.1','admin','secret',delay=0,retries=0)
+                            with self.assertRaisesRegex(module.ApiError,message): client.request('5100')
+        finally: server.shutdown(); server.server_close(); thread.join()
     def test_http_busy(self):
         class Handler(BaseHTTPRequestHandler):
             calls=0

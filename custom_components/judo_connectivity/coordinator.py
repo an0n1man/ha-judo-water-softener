@@ -5,13 +5,15 @@ import asyncio
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator, UpdateFailed
 from homeassistant.exceptions import ConfigEntryAuthFailed, HomeAssistantError
 from .protocol import ApiError, commands, decode, MODELS
+from .compatibility import CONF_MODULE_SOFTWARE, SOFTWARE_UNKNOWN, compatible_commands
 
 LOGGER=logging.getLogger(__name__)
 
 class JudoCoordinator(DataUpdateCoordinator):
     def __init__(self,hass,entry,client,model,serial):
         super().__init__(hass,LOGGER,name='JUDO '+serial,config_entry=entry,update_interval=timedelta(seconds=180))
-        self.client=client; self.model=model; self.serial=serial; self.catalog=commands(model)
+        self.client=client; self.model=model; self.serial=serial
+        self.catalog=compatible_commands(commands(model),model,entry.options.get(CONF_MODULE_SOFTWARE,SOFTWARE_UNKNOWN))
         self.operation_lock=asyncio.Lock(); self.metadata={}; self.last_errors={}
         self.poll_names=[n for n,c in self.catalog.items() if not c.write and not c.period and c.lengths==(0,)]
         self.static={'serial','firmware','commissioning','service_phone'}

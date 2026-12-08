@@ -7,7 +7,8 @@
         "data": {
           "host": "Connectivity module IP address",
           "username": "Username",
-          "password": "Password"
+          "password": "Password",
+          "module_software": "Connectivity module software version"
         }
       },
       "reconfigure": {
@@ -39,6 +40,20 @@
       "unique_id_mismatch": "Different device detected",
       "reconfigure_successful": "Reconfiguration successful",
       "reauth_successful": "Reauthentication successful"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Connectivity module software",
+        "description": "Choose the version shown in the connectivity module web interface, not the appliance firmware. 3.04 support is experimental. For device type 0x33, selecting 3.04 removes affected entities and their customizations.",
+        "data": {"module_software": "Connectivity module software version"}
+      }
+    }
+  },
+  "selector": {
+    "module_software": {
+      "options": {"unknown": "Other or unknown", "v3_04": "3.04", "v3_20_plus": "3.20 or newer"}
     }
   }
 }

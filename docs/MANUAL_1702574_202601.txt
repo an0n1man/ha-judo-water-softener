@@ -1,0 +1,1257 @@
+Verbindung über Internet /
+Smart Home für internetfähige
+JUDO-Geräte
+Überwachung und Bedienung per App / Smart Home Anschlussmöglichkeiten
+Gültig für: EU-Länder und Schweiz
+Sprache: deutsch
+
+
+
+
+                     Vor Anschluss lesen und aufbewahren!
+                                                    Inhaltsverzeichnis
+
+Inhaltsverzeichnis
+1      Inhalt der Anleitung..................                3
+2      Voraussetzungen für die Fern-
+       überwachung/-bedienung........                        3
+3      Möglichkeiten der Verbindung
+       mit dem Internet........................              3
+4      Die JU-Control App...................                 4
+4.1    JU-Control App installieren.........                  4
+4.2    JU-Control App starten...............                 4
+4.3    Benutzerkonto anlegen...............                  4
+4.4    Standort hinzufügen bzw. aus-
+       wählen.........................................       4
+4.5    Gerät hinzufügen / Geräteüber-
+       sicht.............................................    5
+4.6    Netzwerkverbindung herstellen...                      6
+4.7    Menü eines verbundenen Geräts
+       aufrufen.......................................       6
+4.8    Benutzerverwaltung und -ein-
+       stellungen.................................... 11
+4.9    Benachrichtigungen....................               15
+4.10   Benutzername oder Passwort
+       vergessen?.................................. 17
+5      Für Experten: Einstellungen
+       über das JUDO Web Interface..                        18
+5.1    Verbindung zum JUDO Web
+       Interface herstellen.....................            18
+5.2    JUDO Web Interface - Übersicht.                      20
+5.3    JUDO Web Interface - Einstel-
+       lungen.........................................      20
+6      Steuerung über Amazon Alexa                          23
+7      Lokale Schnittstelle: REST API                       24
+8      Connectivity-Modul zurückset-
+       zen.............................................. 26
+9      Datenschutzerklärung..............                   26
+10     Kundendienst............................ 28
+
+
+
+
+2                                                 JUDO Smart Home        1702574 • 2026/01
+                                              Inhalt der Anleitung
+
+1                      Inhalt der Anleitung               2          Voraussetzungen
+JUDO-Geräte mit eingebautem bzw. nach-                               für die Fernüberwa-
+träglich eingebautem JUDO Connectivity-                              chung/-bedienung
+Modul, sowie Enthärter der Serie
+i-soft PRO, bieten folgende Möglichkeiten                 Eine Fernüberwachung bzw. -bedienung
+zur Fernüberwachung bzw. -steuerung:                      des Geräts erfordert
+• über mobile Endgeräte wie Smart                         • für Geräte, die nicht zur i-soft PRO-
+     Phone oder Tablet, mit Hilfe der JU-                     Serie gehören: ein ins Gerät eingebau-
+     Control App                                              tes JUDO Connectivity-Modul (entwe-
+                                                              der bereits eingebaut ab Werk, oder
+• per Sprachbefehl über Amazon Alexa
+                                                              nachträglich als Zubehör)
+• per REST API, zur Verwendung für
+                                                          • eine stabile LAN- oder WLAN-Verbin-
+     lokale Smart-Home-Systeme.
+                                                              dung mit dem Internet über das Heim-
+                                                              netzwerk (siehe Kapitel 5.1)
+Diese Anleitung beschreibt die notwendi-                  • das Anlegen eines Benutzerkontos über
+gen Schritte zur Integration dieser Geräte in                 die JU-Control App, die sich auch über
+lokale Smart-Home-Steuerungen.                                den Browser (www.ju-control.app/) öff-
+      Einbau und Anschluss des JUDO                           nen lässt
+                                                          • die Verknüpfung des Geräts mit dem
+      INFO_NO_HEADER
+
+
+
+
+      Connectivity-Moduls sind in der sepa-
+      raten Einbauanleitung beschrieben,                      Benutzerkonto
+      die dem als Zubehör erhältlichen
+      Connectivity-Modul beigefügt ist.
+                                                          3          Möglichkeiten der Ver-
+      Für Geräte der i-soft PRO-Serie ist                            bindung mit dem Internet
+      die Internetfähigkeit bereits in der
+      Gerätesteuerung integriert. Daher                   So lassen sich internetfähige JUDO-Geräte
+      ist für diese Geräte kein Connec-                   mit dem Heimnetzwerk verbinden:
+      tivity-Modul notwendig.                             • per LAN-Kabel
+      Die Abbildungen können je nach Art                  • per WLAN (direkt mit dem Router oder
+      des mobilen Geräts von den in dieser                     über einen WLAN-Repeater)
+      Anleitung enthaltenen Bildern abwei-
+      chen.
+
+
+
+
+1702574 • 2026/01                         JUDO Smart Home                                         3
+                                    Die JU-Control App
+
+4        Die JU-Control App                    4.3                      Benutzerkonto anlegen
+Die JU-Control App bietet die Bedienober-      So wird's gemacht:
+fläche, um fernbedienfähige JUDO-Geräte        1.    Die Schaltfläche Registrieren anwählen.
+von mobilen Endgeräten aus zu verwalten,             Das Fenster zur Eingabe der Benutzer-
+zu bedienen und zu überwachen.                       daten erscheint.
+                                               2.    Benutzerdaten eingeben.
+4.1      JU-Control App installieren
+                                                                          Die mit * gekennzeichneten Fel-
+                                                                          INFO_NO_HEADER
+
+
+
+
+•     Mobile Endgeräte: JU-Control vom IOS                                der sind Pflichtfelder und müssen
+      App Store bzw. Android Playstore her-                               ausgefüllt werden.
+      unterladen und installieren.
+                                                                          Benutzername und Passwort
+•     PC oder Laptop: Browser
+                                                                          festhalten für den späteren
+      starten und die Webadresse
+                                                                          Gebrauch.
+      https://www.ju-control.app eingeben.
+
+                                               3.    Kontrollkästchen links neben Daten-
+4.2      JU-Control App starten                      schutzerklärung akzeptieren anwählen
+Nach dem Start der JU-Contol App                     (siehe auch Kapitel 9).
+erscheint die Aufforderung zur Anmeldung       4.    Ganz unten Feld Registrieren anwäh-
+bzw. Registrierung:                                  len.
+                                                     Zur Bestätigung wird eine E-Mail an die
+                                                     in der Registrierung angegebene E-
+                                                     Mail-Adresse gesandt.
+                                               5.    Den in der E-Mail enthaltenen Link hier
+                                                     zur Bestätigung anwählen.
+                                                     Das Benutzerkonto wird freigeschal-
+                                                     tet und ist künftig mit dem festgelegten
+                                                     Benutzernamen und Passwort zugäng-
+                                                     lich.
+
+
+                                               4.4                      Standort hinzufügen bzw. aus-
+                                                                        wählen
+                                               Nach dem erstmaligen Anmelden in der JU-
+                                               Control App ist noch kein Standort angelegt.
+Falls noch kein Benutzerkonto angelegt
+wurde:                                                 Der Standort bezeichnet den Einbau-
+                                                       INFO_NO_HEADER
+
+
+
+
+• Feld Registrieren anklicken bzw. antip-              ort des Geräts.
+     pen und den Anweisungen im Kapitel                In der JU-Control App lassen sich
+     4.3 folgen.                                       mehrere Standorte anlegen.
+Falls bereits ein Benutzerkonto angelegt
+wurde:
+• Den Benutzernamen und das Passwort
+     eingeben und Feld Anmelden anklicken
+     bzw. antippen.
+
+
+
+
+4                                  JUDO Smart Home                                         1702574 • 2026/01
+                                   Die JU-Control App
+
+So wird's gemacht:
+1.   Schaltfläche Standort hinzufügen
+     anwählen.
+
+
+
+
+                                              3.    Schaltfläche Hinzufügen anwählen.
+
+2.   Die Standortdaten eingeben.                    Der neu angelegte Standort wird ange-
+                                                    zeigt und steht unter der Schaltfläche
+           Falls der Standort mit der bei
+           INFO_NO_HEADER
+
+
+
+
+                                                    Standort zukünftig zur Anwahl zur Ver-
+           der Registrierung eingegebe-             fügung.
+           nen Adresse übereinstimmt, kön-
+           nen diese Angaben durch Ankli-
+           cken bzw. Antippen des Felds       4.5                      Gerät hinzufügen / Geräte-
+           Aus Registrierungsdaten über-                               übersicht
+           nehmen einfach und zeitsparend
+           übernommen werden.                 Dem zuvor angelegten Standort wird nun
+                                              das Gerät hinzugefügt.
+
+                                                      Einem Standort können auch meh-
+                                                      INFO_NO_HEADER
+
+
+
+
+                                                      rere Geräte zugeordnet werden.
+
+                                              So wird's gemacht:
+                                              1.    Den gewünschten Standort anwählen.
+
+
+
+1702574 • 2026/01                  JUDO Smart Home                                                  5
+                                   Die JU-Control App
+
+2.   Die Schaltfläche Gerät hinzufügen
+     anwählen.
+
+
+
+
+3.   Das Gerät hinzufügen
+     – bei Verwendung eines Smartpho-
+        nes, durch Abscannen des QR-
+        Codes mit dem in der Kamera inte-
+        grierten QR-Code Scanner                    Das verknüpfte Gerät wird in der Gerä-
+     – oder durch Eingabe der Geräte-ID.            teübersicht angezeigt.
+
+           Sowohl QR-Code als auch
+                                              4.6                      Netzwerkverbindung herstel-
+           INFO_NO_HEADER
+
+
+
+
+           Geräte-ID sind auf dem Typen-
+           schild des Geräts enthalten.                                len
+                                              Das Gerät anwählen und den Anweisun-
+                                              gen auf dem Display bzw. Bildschirm folgen.
+                                              Die JU-Control App führt entsprechend dem
+                                              Gerätetyp durch die notwendigen Aktionen
+                                              zur Herstellung der Netzwerkverbindung.
+
+                                                      Falls eine Verbindung per LAN
+                                                      INFO_NO_HEADER
+
+
+
+
+                                                      gewünscht wird: Der Anschluss eines
+                                                      LAN-Kabels ist der Regel in der Ein-
+                                                      bau- und Betriebsanleitung des jewei-
+                                                      ligen JUDO-Gerätes beschrieben.
+
+
+                                              4.7                      Menü eines verbundenen
+                                                                       Geräts aufrufen
+                                              Die Kachel des mit dem Standort verbunde-
+                                              nen Geräts einfach antippen, um das Menü
+                                              zu öffnen.
+
+
+6                                  JUDO Smart Home                                  1702574 • 2026/01
+                                Die JU-Control App
+
+                                           4.7.1 Gerätemenü i-soft-Modelle
+
+
+
+
+Abb. 1:   Übersicht der verbundenen
+          Geräte eines Standortes
+
+
+
+                                           Abb. 2:    Menü des ausgewählten Geräts
+
+
+                                           Wasserszenen
+                                           Je nach Aktivität sind unterschiedliche Ein-
+                                           stellungen für Enthärtungsgrad und Lecka-
+                                           geschutz (i-soft SAFE+) oder Leckage-
+                                           warnung (i-soft) erforderlich. Um dies zu
+                                           erleichtern, sind über die Schaltflächen
+                                           Gerätemenü / Wasserszenen einige Vorein-
+                                           stellungen gespeichert und komfortabel ein-
+                                           stellbar:
+
+
+
+
+1702574 • 2026/01               JUDO Smart Home                                       7
+    Die JU-Control App
+
+                      Die voreingestellten Wasserszenen
+                      INFO_NO_HEADER
+
+
+
+
+                      sind nur über die JU-Control App ein-
+                      stellbar, nicht am Gerät.
+
+               Wasserszene einstellen - so wird's
+               gemacht:
+               1.   Das mit dem Standort verbundene
+                    Gerät antippen bzw. anklicken.
+               2.   Die Schaltfläche Wasserszenen antip-
+                    pen bzw. anklicken.
+               3.   Gewünschte Wasserszene durch
+                    Anwählen des Auswahlpunkts aktivie-
+                    ren.
+                    Die Wasserszene ist aktiviert.
+                    Die Einstellung kann jederzeit wieder
+                    geändert werden.
+
+
+
+
+8   JUDO Smart Home                     1702574 • 2026/01
+                                  Die JU-Control App
+
+Wasserszene                   WunschWasserhärte                            Leckageschutzfunktion
+                                                                           bzw. Leckagewarnung
+Normalbetrieb                 8 °dH                                        aktiv
+Duschen                       4 °dH                                        aktiv
+Gartenbewässerung             halber Wert der unbehandel- deaktiviert
+                              ten Wasserhärte + 2 °dH
+Heizungsbefüllung             1 °dH                                        aktiv
+Waschen                       1 °dH                                        aktiv
+Tab. 1: Einstellungen der voreingestellten Wasserszenen
+
+
+Betriebsstatus                                Bedienung
+
+
+
+
+Nach Anwählen der Schaltfläche Betriebs-
+status wird Folgendes angezeigt:
+• die momentan eingestellte Wunsch-
+     Wasserhärte bei Normalbetrieb            Über die Schaltfläche Bedienung sind fol-
+• den Status des Leckageschutzes bzw.         gende Funktionen wählbar:
+     Leckagealarms                            • Salz nachfüllen
+• die voraussichtliche Reichweite des                     Die Nachfüllmenge 25 kg lässt
+     Salzvorrats
+                                                          INFO_NO_HEADER
+
+
+
+
+                                                          sich direkt über die Schaltfläche
+• den Füllgrad des Salzvorrats in 10%-                    25 kg speichern.
+     Schrittweite
+• den aktuellen Wasserdurchfluss in Liter                 Eine abweichende Nach-
+     pro Stunde.                                          füllmenge über Schaltfläche
+                                                          5 - 50 kg speichern.
+                                              •   Wasser absperren
+                                              •   Urlaubsmodus starten (falls verfüg-
+                                                  bar; Wasserdurchfluss begrenzen oder
+                                                  absperren, je nach Eigenschaften und
+                                                  Einstellungen des Geräts)
+
+1702574 • 2026/01                 JUDO Smart Home                                                  9
+                                    Die JU-Control App
+
+•    Sleepmodus starten (d.h. aktive Ent-      Wasserverbrauchsdiagramme
+     härtereinstellungen für eine gewisse      Über diese Schaltfläche lässt sich der Was-
+     Zeit aussetzen - siehe Anleitung des      serverbrauch in unterschiedlichen, zurück-
+     Geräts)                                   liegenden Zeitabschnitten betrachten.
+•    Regeneration starten                      Aus der Diagramm-Anzeige kann ein PDF
+                                               erzeugt werden, das sich je nach Wunsch
+Einstellungen                                  bzw. Möglichkeiten auf dem mobilen End-
+                                               gerät speichern oder weiterleiten lässt. Mit
+                                               der Browser-Version lassen sich zusätzlich
+                                               CSV-Daten in einer Datei speichern.
+
+
+                            5 °dH
+
+
+
+
+                             40 %
+
+
+
+
+Über diese Schaltfläche lassen sich fol-       Betriebsdaten
+gende Einstellungen des Geräts ändern:
+                                               Über diese Schaltfläche ist die seit der Inbe-
+• WunschWasserhärte                            triebnahme geflossene Gesamtwasser-
+• Wasserszenenhärte                            menge und, für Enthärter, die Anzahl der
+• Wasserszenendauer                            Regenerationen anzeigbar.
+• Leckageschutz
+• Salzvorrat
+           Über diese Schaltfläche lässt
+           INFO_NO_HEADER
+
+
+
+
+                                                                                  5590 Liter
+           sich die aktuelle Füllmenge des
+           Salzvorrats korrigieren.
+
+
+
+
+10                                  JUDO Smart Home                      1702574 • 2026/01
+                                     Die JU-Control App
+
+Info                                            4.8.1 Menü öffnen
+                                                Durch Klicken bzw. Tippen in den Bereich
+                                                der Benutzeranzeige öffnet sich das Pull-
+                                                down-Menü mit den entsprechenden Ein-
+                                 i-soft SAFE+
+                                                stellmöglichkeiten und der Benutzerverwal-
+                                                tung.
+
+
+
+
+Über die Schaltfläche Info werden Daten
+angezeigt, die für den Kundendienst rele-
+vant sind.
+
+
+4.8    Benutzerverwaltung und -ein-
+       stellungen
+Im Kopfbereich der JU-Control App wird
+Folgendes angezeigt:
+• der aktuelle Benutzer
+                                                4.8.2 Zusätzlichen Benutzer anle-
+• das Symbol zum Öffnen der Menüaus-
+    wahl
+                                                      gen
+• das Symbol zum Aufruf eventueller                    Voraussetzung zur Anlage eines
+    Benachrichtigungen.
+                                                       INFO_NO_HEADER
+
+
+
+
+                                                       neuen Benutzers in der JU-Control
+                                                       App ist ein zuvor angelegtes eigenes
+                                                       Benutzerkonto.
+
+                                                So wird's gemacht:
+                                                1.   Im Kopfbereich der JU-Control App
+Abb. 3:    Kopfbereich der JU-Control App            oben links auf Benutzer tippen bzw. kli-
+1    Aktueller Benutzer                              cken.
+2    Hauptmenü                                       Das entsprechende Pull-down-Menü
+3    Benachrichtigungen
+                                                     öffnet sich.
+                                                2.   Schaltfläche Benutzerverwaltung
+                                                     anwählen.
+                                                3.   Schaltfläche Weitere Benutzer anwäh-
+                                                     len.
+
+
+
+
+1702574 • 2026/01                    JUDO Smart Home                                       11
+                                     Die JU-Control App
+
+                                                2.   Schaltfläche Benutzerverwaltung
+                                                     anwählen.
+
+
+
+
+                                                3.   Schaltfläche Freigeschaltete Benutzer
+                                                     anwählen.
+
+
+
+
+4.   Einen Namen für den neuen Benutzer
+     in das Feld Benutzername* sowie des-
+     sen Vor- und Nachname in die vorgese-
+     henen Felder eintragen. Durch Anwahl
+     des entsprechenden Kästchens das
+     Gerät auswählen, für das der neue
+     Benutzer angelegt werden soll.
+                                                     Die angelegten Benutzer werden ange-
+5.   Schaltfläche Übernehmen anwählen.
+                                                     zeigt.
+     Der neue Benutzer wurde für das aus-
+     gewählte Gerät angelegt.                   4.8.4 Mögliche Benutzereinstellun-
+                                                      gen
+4.8.3 Freigeschaltete Benutzer                  Menü Benutzereinstellungen öffnen:
+      anzeigen                                  1.   Im Kopfbereich der JU-Control App
+So wird's gemacht:                                   links oben auf den Benutzer klicken
+                                                     bzw. tippen.
+1.   Im Kopfbereich der JU-Control App
+                                                     Das Pulldown-Menü öffnet sich.
+     oben links auf Benutzer tippen bzw. kli-
+                                                2.   Menüpunkt Einstellungen anwählen.
+     cken.
+                                                     Das Pulldown-Menü mit den möglichen
+     Das entsprechende Pull-down-Menü
+                                                     Einstellungen erscheint.
+     öffnet sich.
+
+
+12                                   JUDO Smart Home                     1702574 • 2026/01
+                               Die JU-Control App
+
+                                          Schaltfläche Registrierungsdaten ändern
+
+
+
+
+Schaltfläche Sprache Ändern
+
+
+
+
+                                          Abb. 5:   Nachträglich persönliche Daten
+                                                    ändern über Schaltfeld
+                                                    Registrierungsdaten ändern
+
+
+
+
+Abb. 4:   Gewünschte Sprache auswäh-
+          len über Schaltfeld Sprache
+          ändern
+
+
+
+
+1702574 • 2026/01              JUDO Smart Home                                   13
+                                               Die JU-Control App
+
+Schaltfläche Startseite auswählen:                        Schaltfläche Passwort ändern:
+Anzeige nach Start der JU-Control App                     Passwort für das Benutzerkonto ändern
+festlegen
+
+
+
+
+Abb. 6:                Anzeige nach dem Starten der
+                       JU-Control App über Schaltflä-
+                       che Startseite auswählen festle-   So wird's gemacht:
+                       gen (Anzeige alle Geräte oder
+                       Übersicht mehrere Standorte)       1.   Bisheriges Passwort eingeben.
+                                                          2.   Neues Passwort eingeben.
+                                                          3.   Neues Passwort wiederholen.
+Schaltfläche Meldungseinstellungen:                       4.   Speichern.
+Benachrichtigungsmodus für Meldungen                           Das Passwort des Benutzerkontos wird
+festlegen                                                      geändert.
+
+
+
+
+Abb. 7:                Festlegen, auf welchem Weg
+                       Meldungen (z. B. wegen Salz-
+                       mangel) erfolgen sollen: über E-
+                       Mail, SMS oder Push-Nachricht
+
+      Voraussetzung für die Funktionalität
+      INFO_NO_HEADER
+
+
+
+
+      ist der korrekte Eintrag von E-Mail-
+      Adresse bzw. Mobilfunknummer in
+      den Registrierungsdaten.
+
+
+
+
+14                                             JUDO Smart Home                    1702574 • 2026/01
+                                   Die JU-Control App
+
+4.9    Benachrichtigungen                     4.9.1 Mögliche Funktionen
+Benachrichtigungen anzeigen                   Das Menü-Symbol anwählen, um die Aus-
+                                              wahl der möglichen Funktionen anzuzeigen:
+Das Glocken-Symbol anwählen, um even-
+tuell vorhandene Benachrichtigungen (z. B.
+Salzmangelmeldung, Wartungsaufforde-
+rung) anzuzeigen:
+
+
+
+
+                                              Schaltfläche Ereignisliste
+
+
+
+
+                                              Abb. 8:   Über die Schaltfläche Ereignis-
+                                                        liste lassen sich die letzten Mel-
+                                                        dungen der Geräte ansehen.
+
+
+
+
+1702574 • 2026/01                 JUDO Smart Home                                       15
+                                   Die JU-Control App
+
+Schaltfläche Betriebsanleitungen              Schaltfläche Service
+
+
+
+
+                                              Abb. 10:   Über die Schaltfläche Service
+                                                         sind die Kontaktdaten des JUDO
+                                                         Kundendiensts abrufbar.
+
+
+
+
+Abb. 9:   Über die Schaltfläche Betriebs-
+          anleitungen lassen sich die
+          Betriebsanleitungen für die
+          Geräte auswählen und anzei-
+          gen.
+
+
+
+
+16                                 JUDO Smart Home                   1702574 • 2026/01
+                                    Die JU-Control App
+
+Schaltfläche Zusätzliche Serviceadresse            dern anwählen.
+
+
+
+
+                                                   Der Benutzername wird an die eingege-
+                                                   bene E-Mail Adresse gesandt.
+
+                                                   falls das Passwort nicht mehr
+                                                   bekannt ist: Benutzername und E-Mail
+                                                   Adresse, die für die Registrierung ver-
+                                                   wendet wurde, eingeben und das Feld
+                                                   Passwort anfordern anwählen.
+                                                   Ein Link zum Ändern des Passworts
+                                                   wird an die eingegebene E-Mail
+Abb. 11:   Die Schaltfläche Zusätzliche
+                                                   Adresse gesandt.
+           Serviceadresse (über Schaltflä-
+           che Service aufrufbar) bietet die
+                                                   Um das Passwort zu ändern, klicken
+           Möglichkeit, die Kontaktdaten
+                                                   Sie bitte hier und geben Sie das neue
+           des gewünschten Fachhandwer-
+                                                   Passwort ein. Dies ist eine automatisch
+           kers / Installateurs zu speichern.
+                                                   versendete E-Mail. Bitte antworten Sie
+                                                   nicht auf diese Nachricht.
+                                                   Den Link hier in der E-Mail anwählen
+4.10   Benutzername oder Passwort                  und das Passwort ändern.
+       vergessen?                                  Für die nächste Anmeldung im Benut-
+Falls die bei der Registrierung eingege-           zerkonto das neue Passwort verwen-
+benen Angaben für Benutzername oder                den.
+Passwort für eine spätere Anmeldung
+nicht mehr bekannt sind:
+    den Link Benutzername oder Passwort
+    vergessen? anwählen.
+
+
+
+
+    falls der Benutzername nicht mehr
+    bekannt ist: E-Mail Adresse, die für die
+    Registrierung verwendet wurde, einge-
+    ben und das Feld Benutzername anfor-
+
+
+1702574 • 2026/01                   JUDO Smart Home                                     17
+                             Für Experten: Einstellungen über das JUDO Web Interface
+
+5                      Für Experten: Einstellun-          5.1      Verbindung zum JUDO Web
+                       gen über das JUDO Web                       Interface herstellen
+                       Interface                          Ausgangszustand:
+                                                          • Das Connectivity-Modul ist gemäß der
+Das JUDO Connectivity-Modul verfügt
+                                                             beigefügten Einbauanleitung ordnungs-
+über ein integriertes Web Interface, das
+                                                             gemäß in das Gerät eingebaut bzw.
+eine detailliertere Konfiguration der Netz-
+                                                             darin bereits enthalten.
+werkverbindung ermöglicht.
+                                                          Die Verbindung lässt sich auf zwei
+      Bei den Enthärtern der i-soft PRO-
+      INFO_NO_HEADER
+
+
+
+
+                                                          Wegen herstellen:
+      Serie lässt sich die Konfiguration                  • Möglichkeit 1: Das JUDO-Gerät
+      direkt über das Gerätedisplay vorneh-                   mit Connectivity-Modul vom Strom-
+      men.                                                    netz trennen und nach mindestens
+                                                              5 Sekunden wieder mit dem Strom
+Über das Web Interface lässt sich Folgen-
+                                                              verbinden. Das Connectivity-Modul
+des einstellen:
+                                                              stellt für etwa 10 Minuten einen WLAN
+• Anmeldedaten für den Zugang zum                             Access Point für die Konfiguration der
+    internen Web Interface ändern                             Verbindung bereit.
+• Standardverbindung umstellen (LAN /                     • Möglichkeit 2: Bei bestehender Netz-
+    WLAN)                                                     werkverbindung die IP-Adresse des
+• Netzwerk für die LAN-Verbindung zum                         Connectivity-Moduls (z. B. über die
+    Heimnetzwerk einstellen oder ändern                       Benutzeroberfläche des Routers im
+• Netzwerk für die WLAN-Verbindung                            Heimnetzwerk) in den Browser einge-
+    zum Heimnetzwerk einstellen                               ben (Schritt 1 bis 4 der nachfolgenden
+• Gewünschte Verbindung auswählen:                            Schritt-für-Schritt-Anleitung entfallen).
+    zum JUDO-Server (Haken gesetzt),                      Schritt für Schritt zur Verbindung mit
+    oder nur zur lokalen Verbindung (Haken                dem JUDO Web Interface:
+    entfernt)
+                                                          1.    Das Netzgerät des Geräts mit dem
+• Statische IP-Adresse vergeben                                 Stromnetz verbinden.
+• Zeitabweichung zur UTC-Zeit einstellen                  2.    Auf dem mobilen Endgerät (Smart-
+                                                                phone, Tablet oder Laptop) unter Ein-
+      Wenn der Router des Heimnetzwerks
+                                                                stellungen die WLAN-Einstellungen öff-
+      INFO_NO_HEADER
+
+
+
+
+      auf DHCP (automatischer Bezug der
+                                                                nen.
+      IP-Adresse) eingestellt ist, baut sich
+                                                                Die Liste der erkannten WLAN-Netze
+      eine Netzwerk-Verbindung per LAN
+                                                                erscheint.
+      zwischen Connectivity-Modul und
+      Router automatisch auf.
+
+
+
+
+18                                             JUDO Smart Home                      1702574 • 2026/01
+                 Für Experten: Einstellungen über das JUDO Web Interface
+
+3.   Das WLAN-Netz Connectivity-XXXXX
+     auswählen.
+
+     Falls das folgende Dialogfenster
+     erscheint, unbedingt mit Ja abschlie-
+     ßen:
+
+
+
+
+                                               6.   Schaltfläche Anmelden wählen
+                                                    Die Übersichtsseite des JUDO Web
+     Die aktive WLAN-Verbindung Con-                Interface erscheint.
+     nectivity-XXXXX wird angezeigt - das
+     mobile Endgerät ist mit dem WLAN
+     Access Point des Connectivity-Moduls
+     verbunden.
+
+4.   Auf dem mobilen Endgerät (Smart-
+     phone, Tablet oder Laptop) einen Inter-
+     net Browser starten, z.B. Edge oder
+     Chrome, und die URL des Web Inter-
+     face in den Browser eingeben:
+     192.168.4.1
+     Die Aufforderung zur Eingabe der
+     Zugangsdaten zum JUDO Web Inter-
+     face erscheint (Nutzername und Pass-
+     wort).
+
+
+
+                                                         In den WLAN-Einstellungen des
+                                                         INFO_NO_HEADER
+
+
+
+
+                                                         mobilen Endgeräts (Smartphone,
+                                                         Tablet oder Laptop) die Einstel-
+                                                         lung Automatisch verbinden für
+                                                         die WLAN-Verbindungen deak-
+                                                         tivieren. Andernfalls kann beim
+                                                         automatischen Neuverbinden
+                                                         die Verbindung zum Access
+                                                         Point des Web Interface verloren
+                                                         gehen.
+5.   In die Felder der erscheinenden Anmel-
+     deseite die folgenden Zugangsdaten
+     eingeben:
+     Nutzername: admin
+     Passwort: Connectivity
+
+1702574 • 2026/01                   JUDO Smart Home                                    19
+                Für Experten: Einstellungen über das JUDO Web Interface
+
+          In einigen Fällen kann es erfor-   5.3                    JUDO Web Interface - Einstel-
+          derlich sein, die mobilen Daten                           lungen
+          während der Konfiguration aus-
+          zuschalten.                              WICHTIG:
+                                                   INFO_NO_HEADER
+
+
+
+
+                                                   Änderungen in den Einstellungen
+5.2    JUDO Web Interface - Über-                  immer mit der Taste Speichern bestä-
+       sicht                                       tigen - nur dann werden sie auch
+                                                   übernommen.
+
+                                             Folgende Einstellungen lassen sich vorneh-
+                                             men:
+
+
+                                             5.3.1 Anmeldedaten anzeigen oder
+                                                   ändern
+
+
+
+
+Inhalt Webseite        Beschreibung
+Übersicht
+Überschrift            Connectivity-Modul
+Seriennummer           9-stellige Geräte-     Benutzername                  Standard: admin
+                       Identifikationsnum-
+                       mer                    Passwort                      Standard: Connectivity
+
+Hardware-Version       Hardware-Versions-
+                                                   Benutzername und Passwort lassen
+                       nummer des Con-
+                                                   INFO_NO_HEADER
+
+
+
+
+                                                   sich nach Wunsch ändern.
+                       nectivity-Moduls
+Software-Version       Software-Versions-
+                       nummer des Con-       5.3.2 Standard-Verbindung einstel-
+                       nectivity-Moduls            len
+Portal-Server ver-     Anzeige der Verbin-
+bunden?                dung per Haken im
+                       Kontrollkästchen
+Tab. 2: Inhalt der Anzeige                    Wahlmöglichkeiten für                  LAN oder
+                                              den Verbindungs-Stan-                  WLAN
+                                              dard
+
+
+
+
+20                                 JUDO Smart Home                                1702574 • 2026/01
+               Für Experten: Einstellungen über das JUDO Web Interface
+
+5.3.3 LAN-Verbindung konfigurie-             5.3.4 WLAN-Verbindung konfigurie-
+      ren                                          ren
+
+
+
+
+Inhalt                Beschreibung
+Einstellungen auto-   Kontrollkästchen
+matisch beziehen      aktiviert = ein /
+(DHCP)                deaktiviert = aus
+IP-Adresse
+IP-Subnetz-Maske      Eingabe der Daten
+                      notwendig, falls       Inhalt             Beschreibung
+Standard Gateway
+                      DHCP nicht aktiviert
+                                             WLAN ein / aus     Kontrollkästchen akti-
+DNS-Server            ist
+                                                                viert = ein / deaktiviert
+MAC-Adresse                                                     = aus
+                                             Einstellungen      Kontrollkästchen akti-
+                                             automatisch        viert = ein / deaktiviert
+                                             beziehen (DHCP)    = aus
+                                             SSID               Name des WLAN-
+                                                                Netzwerks
+                                             WLAN-Kennwort      Zugangs-Passwort
+                                                                zum WLAN-Netzwerk,
+                                                                mit Kontrollkästchen
+                                                                zur Anzeige als Klar-
+                                                                text oder ****
+
+
+
+
+1702574 • 2026/01                  JUDO Smart Home                                     21
+                 Für Experten: Einstellungen über das JUDO Web Interface
+
+Inhalt              Beschreibung              5.3.6 Lokale Verbindung zum Heim-
+                                                    netzwerk herstellen
+IP-Adresse
+                                              Wenn der Haken neben Verbindung zum
+IP-Sub-                                       Portal-Server herstellen entfernt wird, sind
+netz-Maske                                    nur lokale Verbindungen möglich. Auf diese
+                    Eingabe der Daten
+Standard-Gate-      notwendig, falls DHCP     Weise lässt sich eine ausschließlilch lokale
+way                 nicht aktiviert ist       Verbindung zu einem Smart-Home-System
+                                              herstellen.
+DNS-Server
+                                              Die Kommandos der JUDO REST API
+MAC-Adresse                                   ermöglichen eine lokale Bedienung des
+                                              Geräts (siehe Kapitel 7 Lokale Schnittstelle:
+                                              REST API, Seite 24).
+5.3.5 Verbindung zum JUDO-Portal-
+      server herstellen
+                                              5.3.7 Einstellungen Zeit und Datum
+
+
+
+
+                                              Folgende Wahlmöglichkeiten bestehen für
+                                              die Zeit- und Datumseinstellung:
+
+
+
+
+22                                 JUDO Smart Home                      1702574 • 2026/01
+                                              Steuerung über Amazon Alexa
+
+6                         Steuerung über Amazon              2.   Mit den Zugangsdaten des persönli-
+                                                                  chen Amazon-Accounts anmelden.
+                          Alexa                              3.   Zum JUDO Skill navigieren (über die
+                                                                  verfügbaren Kategorien oder direkt über
+         Um die Sprachsteuerung Amazon
+         INFO_NO_HEADER
+
+
+
+
+                                                                  die Suche).
+         Alexa zur Bedienung des Geräts nut-                 4.   JUDO Skill aktivieren.
+         zen zu können, ist Folgendes not-                        Die Konfigurationsseite des JUDO
+         wendig:                                                  Skills öffnet sich.
+     •                    ein Amazon Echo Gerät oder ein     5.   Auf der Konfigurationsseite das Benut-
+                          mobiles Endgerät mit Amazon App         zerkonto für die JU-Control App (siehe
+     •                    ein Netzwerkzugang                      Kapitel 4.3) mit dem JUDO Skill ver-
+         Falls mit der JU-Control App meh-                        knüpfen.
+         rere Geräte verbunden sind, ist die                 6.   Das JUDO Gerät auswählen, das über
+         Sprachsteuerung nur für eines der                        Amazon Alexa gesteuert werden soll.
+         Geräte möglich.                                          Der Skill ist aktiv, und das ausgewählte
+                                                                  Gerät lässt sich per Sprachbefehl steu-
+                                                                  ern.
+Der JUDO Skill lässt sich auf unterschiedli-
+che Weise aktivieren:                                        Verfügbare Sprachbefehle
+• in der Alexa App, oder                                     Eine Liste der möglichen Sprachbefehle
+                                                             steht auf der JUDO Webseite unter
+• über den Webbrowser
+                                                             https://judo.eu/produkte/alexa/ zur Verfü-
+                                                             gung.
+JUDO Skill in der Alexa App aktivieren
+1.   Alexa App aus dem jeweiligen App
+     Store (Apple App Store / Google Play
+     Store) herunterladen.
+2.   Skills und Spiele im Menü der Alexa
+     App auswählen.
+3.   In die Suchleiste den Skill JUDO einge-
+     ben.
+4.   JUDO Skill aktivieren.
+     Die Konfigurationsseite des JUDO
+     Skills öffnet sich.
+5.   Auf der Konfigurationsseite das Benut-
+     zerkonto für die JU-Control App (siehe
+     Kapitel 4.3) mit dem JUDO Skill ver-
+     knüpfen.
+6.   Das JUDO Gerät auswählen, das über
+     Amazon Alexa gesteuert werden soll.
+     Der Skill ist aktiv, und das ausgewählte
+     Gerät lässt sich per Sprachbefehl steu-
+     ern.
+
+JUDO Skill über den Webbrowser aktivie-
+ren
+1.   Über den Webbrowser die Webseite
+     https://www.amazon.de/skills aufrufen.
+
+
+1702574 • 2026/01                                  JUDO Smart Home                                        23
+                                       Lokale Schnittstelle: REST API
+
+7                      Lokale Schnittstelle:            Einbinden des Geräts in eine Netz-
+                                                        werk-Infrastruktur:
+                       REST API
+                                                        • siehe Kapitel 5.1
+Die REST API ermöglicht den Zugriff auf
+Parameter und Funktionen internetfähiger                      Bei Tests mit einem Web-Browser
+                                                              INFO_NO_HEADER
+
+
+
+
+JUDO Geräte.                                                  kann es wegen des genutzten HTTP-
+                                                              Protokolls zu Sicherheitswarnungen
+      Geräte mit JUDO Connectivity-Modul
+      INFO_NO_HEADER
+
+
+
+
+                                                              kommen. In diesem Fall unter Sicher-
+      benötigen mindestens Soft-                              heits-Ausnahmeregel bestätigen ein
+      ware-Version 3.20 und Hard-                             Häkchen bei Diese Ausnahme dauer-
+      ware-Version 4.0.                                       haft speichern setzen. Dadurch wird
+                                                              die Warnung für dieses Zertifikat in
+      Enthärter der i-soft PRO-Serie benöti-
+                                                              Zukunft nicht mehr angezeigt.
+      gen mindestens Software-Version
+      1.4.1.
+                                                        Die JUDO REST API lässt sich für fol-
+Über die Schnittstelle ist es möglich,                  gende JUDO-Geräte verwenden:
+• Einstellungen am Gerät vorzunehmen                    • Enthärter i-soft, i-soft safe und i-soft
+   und den Betriebsstatus zu lesen.                         SAFE+
+• den Datenaustausch mit den Bedien-                    • Leckageschutz ZEWA i-safe und
+   und Anzeige-Elementen des Geräts in                      bestehende Kombinationen mit Rück-
+   eine lokale Smart Home Steuerung zu                      spül-Schutzfiltern bzw. Hauswassersta-
+   integrieren.                                             tionen
+Voraussetzung zur Nutzung der Schnitt-                  • Dosierpumpe i-dos eco
+stelle:                                                 • Heizungsbefüllung i-fill
+• das JUDO-Gerät ist mit einem Connec-
+     tivity-Modul ausgestattet und entweder             Gerätetyp abfragen
+     per LAN oder per WLAN mit dem Heim-                    Der Gerätetyp lässt sich mit dem Befehl
+     netzwerk verbunden.                                    FF00 abfragen. Das Gerät antwortet mit
+Kommunikationsmodus:                                        dem Gerätetyp des angeschlossenen
+• Die Daten des Geräts werden JSON-                         Geräts.
+   kodiert übertragen.                                      Anfrage an REST API:
+                                                            GET/api/rest/FF00
+• Der Zugriff auf die REST API wird stan-
+                                                            Antwort von REST API:
+   dardmäßig per HTTP Basic Authentica-
+                                                            HTTP/1.1 200 OK
+   tion geschützt.
+                                                            Content-Type: application/json; charse-
+Anmeldedaten:                                               t=iso-8859-1
+• Die Anmeldedaten für die Authentifizie-                   ["data":"37"]
+   rung sind identisch mit den Anmelde-
+   daten des WEB Interface (siehe Kapitel               Kommunikationsablauf
+   5.1).                                                    Die Anfrage wird als HTTP GET Befehl
+REST API URL:                                               an das Connectivity-Modul gestellt:
+• http://<lokale IP-Adresse> oder:                          Anfrage an REST API:
+• http://connectivity-XXXXX (XXXXX                          GET/api/rest/0600 HTTP/1.1
+   steht als Platzhalter für die letzten 5                  Accept: application/json, text/javascript
+   Stellen der jeweiligen Seriennummer -                    Authorization: Basic =
+   siehe Übersicht Info im Web Interface)                   Antwort von REST API:
+                                                            HTTP/1.1 200 OK
+
+
+24                                          JUDO Smart Home                       1702574 • 2026/01
+   Content-Type: application/json; charse-      Fehlerauflistung für Kommunikations-
+   t=iso-8859-1                                 fehler:
+   ["data":"31d40000"]                          0: wenn nicht genügend Bytes empfan-
+          Die in "data" gekapselten Daten       gen wurden
+                                                1: wenn die interne Prüfsumme falsch
+         INFO_NO_HEADER
+
+
+
+
+          werden als HEX-Zeichenkette
+          übergeben.                            ist
+                                                2: wenn die Daten (Bytes 0,1) nicht wie
+Fehlermeldungen
+                                                erwartet sind
+   Wenn eine Anfrage nicht beantwor-            3: wenn der Funktionscode (Bytes 2,3)
+   tet wird oder wenn der Aufbau für das        nicht wie erwartet ist
+   Kommando falsch ist, wird eine Feh-          4: wenn eine Fehlermeldung empfan-
+   lermeldung vom Connectivity-Modul            gen wurde
+   zurückgegeben.                               5: wenn eine formal korrekte Antwort
+   Allgemeine Fehlermeldungen:                  eingegangen ist.
+   RestApiErrorInvalidArgument = -1
+   RestApiErrorInvalidMessage = -2                Beispiel für 1 (if checksum is
+                                                  INFO_NO_HEADER
+
+
+
+
+   RestApiErrorBufferTooSmall = -3, (max.         incorrect)
+   80 Bytes)                                      Internal checksum der Response vom
+   RestApiErrorBufferBusy = -4                    Steuergerät nicht in Ordnung:
+   HTTP/1.1 500 Internal Server Error             Response: FF0001
+   Wenn die Argumente falsch sind
+   (RestApiErrorInvalidArgument) oder zu
+   lang sind (RestApiErrorBufferTooSmall).   Unterstützte Kommandos
+   HTTP/1.1 400 Bad Request
+                                             • Die vom jeweiligen Gerätetyp unter-
+   Wenn keine Argumente vorhanden sind
+                                                stützten Kommandos sind in der Tabelle
+   oder das Kommando nicht erlaubt ist,
+   folgt RestApiErrorInvalidMessage.
+                                                JUDO REST API - Geräte und Kom-
+   HTTP/1.1 429 Too Many Requests\r
+                                                mandos
+   \nRetry-After: 2
+   Wenn ein Request nicht zeitnah (1,5
+                                                auf der JUDO Webseite unter
+   Sekunden, RestApiErrorBufferBusy)
+                                                https://judo.eu/produkte/api/ beschrie-
+   verarbeitet werden kann: (Hinweis:
+                                                ben.
+   Retry nach 2 sec), z. B. das Steuerge-
+   rät antwortet nicht.
+   Spezielle Fehlermeldungen der Geräte-
+   steuerung:
+   Wenn die Antwort nicht auswertbar ist,
+   wird eine Error-Response zurückgege-
+   ben. Die Response startet mit 0xFF.
+
+
+
+
+1702574 • 2026/01                 JUDO Smart Home                                     25
+                              Connectivity-Modul zurücksetzen
+
+8       Connectivity-Modul                     9       Datenschutzerklärung
+        zurücksetzen                           Die JUDO Wasseraufbereitung GmbH
+Das Connectivity-Modul lässt sich auf den      erhebt, verarbeitet und nutzt im Rahmen
+Lieferzustand zurückzusetzen.                  der Installation, Wartung, Reparatur und
+                                               dem Betrieb von JUDO Wasseraufberei-
+                                               tungsgeräten ausschließlich zur vertragli-
+                                               chen Abwicklung die nachfolgend genann-
+                                               ten Daten, die nicht an Dritte weitergegeben
+                                               werden:
+                                               • Gerätespezifische Daten (lnbetriebnah-
+                                                    medaten, Gerätetyp, Gerätenummer)
+                                               • Name und Kontaktdaten des Installa-
+                                                    teurs (Firma, Vorname, Nachname,
+                                                    Land, Straße, Hausnummer, PLZ,
+                                                    Stadt, Telefonnummer und E-Mail)
+                                               • Einbauort (Land, Straße, Hausnummer,
+So wird's gemacht:                                  PLZ und Ort)
+                                               • Kundenregistrierungsdaten (Benutzer-
+1.   Das mit dem Gerät verbundene Con-
+                                                    name, Vorname, Nachname, Land,
+     nectivity-Modul aus der Halterung ent-
+                                                    Straße, Hausnummer, PLZ, Ort, Tele-
+     nehmen.
+                                                    fonnummer Festnetz, Telefonnummer
+2.   Mit einer SIM-Karten-Nadel oder ähn-
+                                                    Mobil und E-Mail)
+     lichem den Schalter in der kleinen Öff-
+     nung (siehe Pfeil) mindestens 10          • lnbetriebnahmedaten (lnbetriebnahme-
+     Sekunden gedrückt halten.                      datum)
+                                               • Konfigurationsdaten der Wasseraufbe-
+     Die LEDs (orange/rot/grün) am Connec-          reitungsgeräte
+     tivity-Modul erlöschen daraufhin.         • Einstellungen der Wasseraufberei-
+                                                    tungsgeräte (Rohwasserhärte, Wunsch-
+     Nach einer Weile beginnt nacheinander          wasserhärte, Grenzwerteinstellungen
+                                                    des Leckageschutzes)
+     ° die orange LED zu blinken und
+        signalisiert damit, dass sich das      • Ereignisse und Störmeldungen.
+        Connectivity-Modul in Verbindung
+        mit der Gerätesteuerung befindet       Die Speicherung der Daten dient folgenden
+     ° die rote LED zu blinken und zeigt       Zwecken:
+        damit an, dass ein WLAN-Bereich        • Mit den gerätespezifischen Daten ist
+        verfügbar ist, in dem der Aufbau           eine Identifizierung auf den Servern der
+        der Verbindung stattfinden kann            JUDO Wasseraufbereitung GmbH mög-
+     ° die grüne LED zu blinken als                lich.
+        Signal, dass sich die Verbindung       • Mit den Kontaktdaten des Installateurs
+        zum JUDO-Server im Aufbau befin-           (sofern diese eingegeben wurden) kann
+        det.                                       im Störfall oder bei einer notwendigen
+     Sobald alle 3 LEDs leuchten, ist das          Wartung Verbindung aufgenommen
+     Connectivity-Modul nach der Rückset-          werden.
+     zung in den Lieferzustand wieder ord-     • Mit den Daten der Aktivierung bzw.
+     nungsgemäß verbunden.                         Inbetriebnahme und denen des Einbau-
+                                                   ortes kann die Zuordnung der zustän-
+
+
+26                                   JUDO Smart Home                    1702574 • 2026/01
+    digen Kundendienststelle und der           Sie haben das Recht, dass die von Ihnen
+    genauen Ortsbestimmung des Wasser-         gespeicherten Daten ggf. zu berichtigen,
+    aufbereitungsgerätes erfolgen.             zu sperren oder zu löschen sind. Ferner
+•   Die Registrierungsdaten ermöglichen        können Sie ihre Einwilligung zur Nutzung
+    JUDO die Kontaktaufnahme mit dem           von freiwillig angegebenen personenbe-
+    Kunden, z. B. bei notwendigen Kunden-      zogenen Daten jederzeit mit Wirkung für
+    dienstbesuchen.                            die Zukunft ganz oder teilweise widerrufen.
+•   Die lnbetriebnahmedaten ermöglichen        Hierzu genügt eine formlose Mitteilung an
+    dem JUDO Kundendienst eine optimale        Kundendienst@judo.eu. Die JUDO Wasser-
+    Beratung bei Störfällen und eine opti-     aufbereitung GmbH wird dann die betreffen-
+    male Vorarbeit bei Kundendiensteinsät-     den Daten löschen, sofern dem gesetzliche
+    zen und Wartungsarbeiten.                  Regelungen nicht entgegenstehen.
+•   Für letztere dient die Datenübertragung    Im Übrigen wird die JUDO Wasseraufbe-
+    im Störfall: Der JUDO Kundendienst         reitung GmbH Ihre Daten mit vollständi-
+    erhält Informationen über die Art der      ger Abwicklung des Vertragsverhältnis-
+    gemeldeten Störung sowie die Daten-        ses löschen. An die Stelle der Löschung
+    übertragung im laufenden Betrieb (die      tritt eine Sperrung, soweit einer Löschung
+    Datenübertragung erfolgt über eine ver-    gesetzliche, satzungsmäßige oder vertragli-
+    schlüsselte TLS Verbindung zwischen        che Aufbewahrungsfristen entgegenstehen.
+    dem Wasseraufbereitungsgerät und
+    dem Endgerät des Nutzers über Server       Version: 1.0 Datum: 2017-01-01
+    der JUDO Wasseraufbereitung GmbH -
+    es werden keine Verbindungsdaten auf-
+    gezeichnet).
+
+Die Verbindung ermöglicht im laufenden
+Betrieb eine externe Erreichbarkeit über das
+Internet mit folgenden Funktionen:
+• Einstellungsänderungen vom Endgerät
+     (z. B. Smartphone) des Nutzers an das
+     Wasseraufbereitungsgerät
+• Sendung von Anzeigedaten vom Was-
+     seraufbereitungsgerät an das Endgerät
+     des Nutzers
+• Meldungen vom Wasseraufbereitungs-
+     gerät an das Endgerät des Nutzers
+• Auskunftsrecht, Berichtigung, Löschung
+     und Sperrung von Daten, Recht auf
+     Widerruf.
+Auf Anfrage erhalten Sie jederzeit unent-
+geltlich Auskunft über die zu Ihrer Person
+gespeicherten Daten, über deren Herkunft,
+über die Empfänger sowie über den Zweck
+der Speicherung. Die Auskunft können Sie
+unter folgenden Kontaktdaten einholen:
+Kundendienst@judo.eu.
+
+
+
+1702574 • 2026/01                  JUDO Smart Home                                      27
+                                     Kundendienst
+
+10     Kundendienst
+              JUDO Wasseraufbereitung GmbH
+              Postfach 380 • D-71351 Winnenden
+ DE
+              Tel. +49 (0)7195 / 692-0
+              E-mail: info@judo.eu • judo.eu
+              JUDO Wasseraufbereitung GmbH • Niederlassung Österreich
+              Josef-Sandhofer-Straße 15 • A-2000 Stockerau
+ AT
+              Tel. +43 (0)22 66 / 6 40 78 • Fax +43 (0)22 66 / 6 40 79
+              E-mail: info@judo-online.at • judo-online.at
+              JUDO Wasseraufbereitung AG
+              Industriestrasse 15 • CH-4410 Liestal
+ CH
+              Tel. +41 (0)61 906 40 50 • Fax +41 (0)61 906 40 59
+              E-mail: info@judo-online.ch • judo-online.ch
+              JUDO Wasseraufbereitung GmbH • Filiaal - Filiale Benelux
+              Laarbeeklaan - Av. du Laerbeek, 72 A1 • B-1090 Brussel-Bruxelles
+ BENELUX
+              Tel./Tél. +32 (0)24 60 12 88 • Fax +32 (0)24 61 18 85
+              E-mail: info.benelux@judo.eu • judo.eu
+              JUDO France SARL
+              76 Rue de la Plaine des Bouchers (Technosud) • F-67100 Strasbourg
+ FR
+              Tel. +33 (0)3 88 65 93 94 • Fax +33 (0)3 88 65 98 49
+              E-mail : info@judo.fr • judo.fr
+
+Eingebaut durch / am:
+
+
+
+
+Sämtliche Bild-, Maß- und Ausführungsangaben entsprechen dem Tag der Drucklegung.
+Änderungen, die dem technischen Fortschritt und der Weiterentwicklung dienen, behalten
+wir uns vor. Modell- und Produktansprüche können nicht geltend gemacht werden.
+
+
+
+
+28                                JUDO Smart Home                     1702574 • 2026/01
+

@@ -6,9 +6,11 @@ Local HTTP REST API for internet-capable JUDO appliances. No JU-Control cloud lo
 
 1. Extract the archive. Copy `custom_components/judo_connectivity` to `<HA config>/custom_components/judo_connectivity` (for Docker installations, the directory mounted as `/config`).
 2. Restart Home Assistant. Open **Settings → Devices & services → Add integration → JUDO Connectivity**.
-3. Enter the connectivity module IP address (literal IPv4 or IPv6), web-interface username and password. These are NOT the JU-Control cloud account credentials.
+3. Enter the connectivity module IP address (literal IPv4 or IPv6), web-interface username and password. Select the module software version shown in its web interface. These are NOT the JU-Control cloud account credentials or the appliance firmware version.
 4. The integration reads `FF00` and `0600` to identify the appliance and prevent duplicate entries. Reconfigure the entry to change IP/credentials without changing its identity.
 5. For debugging, disable or unload the integration while using the standalone tool to avoid competing requests.
+
+The module software selection can be changed under **Settings → Devices & services → JUDO Connectivity → Configure**. Existing installations default to **Other or unknown**, preserving their previous behavior. The **3.04** profile is experimental: for the tested i-soft SAFE+ (device type `0x33`), it skips the failed hardness, salt, salt-warning and service-phone reads and the unverified historical water reads. It also removes their dependent entities and setting controls; other models and the standalone debugger are unchanged. Selecting 3.04 removes previously registered affected entities, including their registry customizations; changing back recreates them with defaults. Writes were not tested and other controls remain unchanged. The manufacturer specifies connectivity-module software **3.20 or later** and hardware **4.0 or later** for the REST API; the profile does not guarantee 3.04 support.
 
 Credentials are stored in the HA config entry; protect the HA configuration and backups. HTTP Basic authentication is unencrypted on the wire. Use only a trusted local network; never expose or forward the JUDO HTTP interface to the internet. Prefer a DHCP reservation. No passwords are logged by this package; raw appliance response bodies and serial numbers are logged by the CLI and may be sensitive.
 
@@ -22,16 +24,16 @@ Credentials are stored in the HA config entry; protect the HA configuration and 
 
 ### Model-specific coverage
 
-| Device group | IDs (hex) | Entities / controls |
-|---|---|---|
-| i-soft SAFE+ / K SAFE+ | 33,57,42,67 | water counters, salt stock/range, hardness, threshold, operating time, identity; regeneration and water shutoff/open |
-| i-soft / K | 32,53,43,54 | similar monitoring; regeneration and leakage alarm set/reset, not valve control |
-| i-soft PRO / PRO L | 58,4B,4C | above plus flow, temperature, scene, leakage masks and current draw, readable leakage limits; regeneration / water shutoff/open |
-| i-soft PRO XL | 6E,69 | status, four-byte salt mass, water counters, regeneration, water shutoff/open; no undocumented salt mass write |
-| SOFTwell P/S/K/KP/KS | 34,59,35,63,36,5A,47,62,48,64 | identity, operating time, soft water counter; no documented regeneration call |
-| ZEWA i-SAFE / FILT / PROM-i-SAFE | 44 | valve and leakage states, limits, sleep, holiday, learning, water consumption; model-specific controls |
-| i-dos eco | 41 | pump mode, dosing fields, error/warning codes, water flow and counter; raw dosing units where unclear |
-| i-fill | 3C | water counter and documented fill-limit read; water shutoff/open buttons |
+| Device group                     | IDs (hex)                     | Entities / controls                                                                                                             |
+| -------------------------------- | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| i-soft SAFE+ / K SAFE+           | 33,57,42,67                   | water counters, salt stock/range, hardness, threshold, operating time, identity; regeneration and water shutoff/open            |
+| i-soft / K                       | 32,53,43,54                   | similar monitoring; regeneration and leakage alarm set/reset, not valve control                                                 |
+| i-soft PRO / PRO L               | 58,4B,4C                      | above plus flow, temperature, scene, leakage masks and current draw, readable leakage limits; regeneration / water shutoff/open |
+| i-soft PRO XL                    | 6E,69                         | status, four-byte salt mass, water counters, regeneration, water shutoff/open; no undocumented salt mass write                  |
+| SOFTwell P/S/K/KP/KS             | 34,59,35,63,36,5A,47,62,48,64 | identity, operating time, soft water counter; no documented regeneration call                                                   |
+| ZEWA i-SAFE / FILT / PROM-i-SAFE | 44                            | valve and leakage states, limits, sleep, holiday, learning, water consumption; model-specific controls                          |
+| i-dos eco                        | 41                            | pump mode, dosing fields, error/warning codes, water flow and counter; raw dosing units where unclear                           |
+| i-fill                           | 3C                            | water counter and documented fill-limit read; water shutoff/open buttons                                                        |
 
 Only regeneration is enabled by default among buttons. Other actions (especially opening after a leak) and setting numbers must be enabled explicitly in the entity registry; use only after checking conditions at the appliance. An HTTP success does not prove a regeneration has completed or a valve moved. No automatic regeneration, valve opening, or safety-setting changes are installed.
 

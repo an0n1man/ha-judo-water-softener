@@ -114,7 +114,7 @@ class Client:
                     conn.request('GET','/api/rest/'+path,headers={'Authorization':self.auth,'Accept':'application/json, text/javascript','Cache-Control':'no-cache','Connection':'close'})
                     resp=conn.getresponse(); status=resp.status; retry_after=resp.getheader('Retry-After',''); body=resp.read(65536).decode('iso-8859-1')
                     if status!=200:
-                        detail={400:'RestApiErrorInvalidMessage (-2)',429:'RestApiErrorBufferBusy (-4)',500:'RestApiErrorInvalidArgument (-1) or RestApiErrorBufferTooSmall (-3)'}.get(status,'')
+                        detail={400:'RestApiErrorInvalidMessage (-2): missing arguments or command not allowed',429:'RestApiErrorBufferBusy (-4): request not processed within 1.5 seconds (e.g. controller did not respond)',500:'RestApiErrorInvalidArgument (-1) or RestApiErrorBufferTooSmall (-3)'}.get(status,'')
                         raise ApiError(f'HTTP {status} {resp.reason} {detail}'.strip(),status)
                     data=response_data(body,write)
                 except (OSError,http.client.HTTPException,ApiError) as exc: error=exc if isinstance(exc,ApiError) else ApiError(type(exc).__name__+': '+str(exc),status)

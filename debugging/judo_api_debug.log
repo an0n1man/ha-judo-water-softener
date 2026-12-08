@@ -1,0 +1,53 @@
+2026-12-08 09:37:04,709 WARNING GET /api/rest/FF00 write=False attempt=1 http=401 latency_ms=153.9 retry_after='' body='' result=HTTP 401 Unauthorized, invalid username or password.
+2026-12-08 09:37:04,710 ERROR Aborted: HTTP 401 Unauthorized, invalid username or password.
+2026-12-08 09:37:42,139 WARNING GET /api/rest/FF00 write=False attempt=1 http=401 latency_ms=141.9 retry_after='' body='' result=HTTP 401 Unauthorized, invalid username or password.
+2026-12-08 09:37:42,139 ERROR Aborted: HTTP 401 Unauthorized, invalid username or password.
+2026-12-08 10:27:29,442 DEBUG GET /api/rest/FF00 write=False attempt=1 http=200 latency_ms=158.8 retry_after='' body='{"data": "33"}' result=OK
+2026-12-08 10:27:29,442 INFO Device 0x33 i-soft SAFE+; reference date=2026-12-08
+2026-12-08 10:27:34,510 DEBUG GET /api/rest/FF00 write=False attempt=1 http=200 latency_ms=68.2 retry_after='' body='{"data": "33"}' result=OK
+2026-12-08 10:27:34,510 INFO PASS device_type              bytes=1 decoded={"device_type": "0x33"}
+2026-12-08 10:27:39,857 DEBUG GET /api/rest/0600 write=False attempt=1 http=200 latency_ms=347.1 retry_after='' body='{"data": "69e30300"}' result=OK
+2026-12-08 10:27:39,857 INFO PASS serial                   bytes=4 decoded={"serial": "254825"}
+2026-12-08 10:27:45,113 DEBUG GET /api/rest/0100 write=False attempt=1 http=200 latency_ms=255.8 retry_after='' body='{"data": "6a1402"}' result=OK
+2026-12-08 10:27:45,113 INFO PASS firmware                 bytes=3 decoded={"firmware": "2.20j"}
+2026-12-08 10:27:54,002 DEBUG GET /api/rest/0E00 write=False attempt=1 http=200 latency_ms=301.0 retry_after='' body='{"data": "63f38450"}' result=OK
+2026-12-08 10:27:54,002 INFO PASS commissioning            bytes=4 decoded={"commissioning_raw": "63f38450"}
+2026-12-08 10:27:59,247 DEBUG GET /api/rest/2500 write=False attempt=1 http=200 latency_ms=245.2 retry_after='' body='{"data": "39126a05"}' result=OK
+2026-12-08 10:27:59,247 INFO PASS operating_time           bytes=4 decoded={"operating_time": 33282.95}
+2026-12-08 10:28:04,496 DEBUG GET /api/rest/2900 write=False attempt=1 http=200 latency_ms=248.6 retry_after='' body='{"data": "e30a0500"}' result=OK
+2026-12-08 10:28:04,496 INFO PASS soft_water               bytes=4 decoded={"soft_water": 330467}
+2026-12-08 10:28:09,735 DEBUG GET /api/rest/2800 write=False attempt=1 http=200 latency_ms=239.2 retry_after='' body='{"data": "1c620700"}' result=OK
+2026-12-08 10:28:09,735 INFO PASS total_water              bytes=4 decoded={"total_water": 483868}
+2026-12-08 10:28:17,081 WARNING GET /api/rest/5100 write=False attempt=1 http=400 latency_ms=2345.5 retry_after='' body='' result=HTTP 400 Bad Request RestApiErrorInvalidMessage (-2)
+2026-12-08 10:28:17,081 ERROR FAIL hardness                 HTTP 400 Bad Request RestApiErrorInvalidMessage (-2)
+2026-12-08 10:28:27,254 WARNING GET /api/rest/5600 write=False attempt=1 http=429 latency_ms=1592.8 retry_after='2' body='' result=HTTP 429 Too Many Requests RestApiErrorBufferBusy (-4)
+2026-12-08 10:28:33,796 WARNING GET /api/rest/5600 write=False attempt=2 http=429 latency_ms=1542.3 retry_after='2' body='' result=HTTP 429 Too Many Requests RestApiErrorBufferBusy (-4)
+2026-12-08 10:28:40,118 WARNING GET /api/rest/5600 write=False attempt=3 http=400 latency_ms=1322.3 retry_after='' body='' result=HTTP 400 Bad Request RestApiErrorInvalidMessage (-2)
+2026-12-08 10:28:40,119 ERROR FAIL salt                     HTTP 400 Bad Request RestApiErrorInvalidMessage (-2)
+2026-12-08 10:28:45,311 WARNING GET /api/rest/5700 write=False attempt=1 http=400 latency_ms=192.6 retry_after='' body='' result=HTTP 400 Bad Request RestApiErrorInvalidMessage (-2)
+2026-12-08 10:28:45,311 ERROR FAIL salt_warning             HTTP 400 Bad Request RestApiErrorInvalidMessage (-2)
+2026-12-08 10:28:50,546 DEBUG GET /api/rest/2300 write=False attempt=1 http=200 latency_ms=235.4 retry_after='' body='{"data": "00"}' result=OK
+2026-12-08 10:28:50,547 INFO PASS hardness_unit            bytes=1 decoded={"hardness_unit": "°dH"}
+2026-12-08 10:28:55,850 WARNING GET /api/rest/5800 write=False attempt=1 http=400 latency_ms=303.4 retry_after='' body='' result=HTTP 400 Bad Request RestApiErrorInvalidMessage (-2)
+2026-12-08 10:28:55,850 ERROR FAIL service_phone            HTTP 400 Bad Request RestApiErrorInvalidMessage (-2)
+2026-12-08 10:29:04,572 WARNING GET /api/rest/FB00080C07EA write=False attempt=1 http=400 latency_ms=139.1 retry_after='' body='' result=HTTP 400 Bad Request RestApiErrorInvalidMessage (-2)
+2026-12-08 10:29:04,572 ERROR FAIL water_day                HTTP 400 Bad Request RestApiErrorInvalidMessage (-2)
+2026-12-08 10:29:09,720 WARNING GET /api/rest/FC003207EA write=False attempt=1 http=400 latency_ms=147.7 retry_after='' body='' result=HTTP 400 Bad Request RestApiErrorInvalidMessage (-2)
+2026-12-08 10:29:09,720 ERROR FAIL water_week               HTTP 400 Bad Request RestApiErrorInvalidMessage (-2)
+2026-12-08 10:29:14,879 WARNING GET /api/rest/FD000C07EA write=False attempt=1 http=400 latency_ms=158.7 retry_after='' body='' result=HTTP 400 Bad Request RestApiErrorInvalidMessage (-2)
+2026-12-08 10:29:14,879 ERROR FAIL water_month              HTTP 400 Bad Request RestApiErrorInvalidMessage (-2)
+2026-12-08 10:29:21,424 WARNING GET /api/rest/FE0007EA write=False attempt=1 http=429 latency_ms=1545.8 retry_after='2' body='' result=HTTP 429 Too Many Requests RestApiErrorBufferBusy (-4)
+2026-12-08 10:29:27,994 WARNING GET /api/rest/FE0007EA write=False attempt=2 http=429 latency_ms=1569.9 retry_after='2' body='' result=HTTP 429 Too Many Requests RestApiErrorBufferBusy (-4)
+2026-12-08 10:29:38,102 WARNING GET /api/rest/FE0007EA write=False attempt=3 http=429 latency_ms=1515.7 retry_after='2' body='' result=HTTP 429 Too Many Requests RestApiErrorBufferBusy (-4)
+2026-12-08 10:29:38,102 ERROR FAIL water_year               HTTP 429 Too Many Requests RestApiErrorBufferBusy (-4)
+2026-12-08 10:29:38,102 INFO SUMMARY passed=8 failed=8 planned=16 dry_run=False
+2026-12-08 10:36:32,984 DEBUG GET /api/rest/FF00 write=False attempt=1 http=200 latency_ms=174.8 retry_after='' body='{"data": "33"}' result=OK
+2026-12-08 10:36:32,985 INFO Device 0x33 i-soft SAFE+; reference date=2026-12-08
+2026-12-08 10:36:46,231 WARNING GET /api/rest/5100 write=False attempt=1 http=400 latency_ms=141.7 retry_after='' body='' result=HTTP 400 Bad Request RestApiErrorInvalidMessage (-2): missing arguments or command not allowed
+2026-12-08 10:36:46,231 ERROR FAIL hardness                 HTTP 400 Bad Request RestApiErrorInvalidMessage (-2): missing arguments or command not allowed
+2026-12-08 10:36:57,838 WARNING GET /api/rest/5600 write=False attempt=1 http=429 latency_ms=1606.7 retry_after='2' body='' result=HTTP 429 Too Many Requests RestApiErrorBufferBusy (-4): request not processed within 1.5 seconds (e.g. controller did not respond)
+2026-12-08 10:37:07,980 WARNING GET /api/rest/5600 write=False attempt=2 http=400 latency_ms=141.4 retry_after='' body='' result=HTTP 400 Bad Request RestApiErrorInvalidMessage (-2): missing arguments or command not allowed
+2026-12-08 10:37:07,980 ERROR FAIL salt                     HTTP 400 Bad Request RestApiErrorInvalidMessage (-2): missing arguments or command not allowed
+2026-12-08 10:37:21,457 WARNING GET /api/rest/FB00080C07EA write=False attempt=1 http=400 latency_ms=162.2 retry_after='' body='' result=HTTP 400 Bad Request RestApiErrorInvalidMessage (-2): missing arguments or command not allowed
+2026-12-08 10:37:21,457 ERROR FAIL water_day                HTTP 400 Bad Request RestApiErrorInvalidMessage (-2): missing arguments or command not allowed
+2026-12-08 10:37:21,457 INFO SUMMARY passed=0 failed=3 planned=3 dry_run=False
