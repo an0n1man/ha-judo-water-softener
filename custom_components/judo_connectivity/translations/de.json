@@ -1,0 +1,44 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "JUDO Connectivity konfigurieren",
+        "description": "Lokale Anmeldedaten des Connectivity-Moduls eingeben.",
+        "data": {
+          "host": "IP-Adresse des Connectivity-Moduls",
+          "username": "Benutzername",
+          "password": "Passwort"
+        }
+      },
+      "reconfigure": {
+        "title": "JUDO Connectivity konfigurieren",
+        "description": "Lokale Anmeldedaten des Connectivity-Moduls eingeben.",
+        "data": {
+          "host": "IP-Adresse des Connectivity-Moduls",
+          "username": "Benutzername",
+          "password": "Passwort"
+        }
+      },
+      "reauth_confirm": {
+        "title": "JUDO Connectivity konfigurieren",
+        "description": "Lokale Anmeldedaten des Connectivity-Moduls eingeben.",
+        "data": {
+          "host": "IP-Adresse des Connectivity-Moduls",
+          "username": "Benutzername",
+          "password": "Passwort"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbindung fehlgeschlagen",
+      "invalid_auth": "Anmeldedaten ungültig",
+      "invalid_host": "Ungültige IP-Adresse"
+    },
+    "abort": {
+      "already_configured": "Bereits eingerichtet",
+      "unique_id_mismatch": "Anderes Gerät erkannt",
+      "reconfigure_successful": "Neu konfiguriert",
+      "reauth_successful": "Erneut angemeldet"
+    }
+  }
+}

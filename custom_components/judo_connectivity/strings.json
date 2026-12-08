@@ -1,0 +1,44 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configure JUDO Connectivity",
+        "description": "Enter the local connectivity module credentials.",
+        "data": {
+          "host": "Connectivity module IP address",
+          "username": "Username",
+          "password": "Password"
+        }
+      },
+      "reconfigure": {
+        "title": "Configure JUDO Connectivity",
+        "description": "Enter the local connectivity module credentials.",
+        "data": {
+          "host": "Connectivity module IP address",
+          "username": "Username",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Configure JUDO Connectivity",
+        "description": "Enter the local connectivity module credentials.",
+        "data": {
+          "host": "Connectivity module IP address",
+          "username": "Username",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect or unsupported device",
+      "invalid_auth": "Invalid authentication",
+      "invalid_host": "Invalid IP address"
+    },
+    "abort": {
+      "already_configured": "Already configured",
+      "unique_id_mismatch": "Different device detected",
+      "reconfigure_successful": "Reconfiguration successful",
+      "reauth_successful": "Reauthentication successful"
+    }
+  }
+}
